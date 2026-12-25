@@ -8,6 +8,7 @@ import android.net.Uri
 import android.net.http.SslError
 import android.os.Bundle
 import android.os.Environment
+import android.view.MotionEvent
 import android.view.View
 import android.view.WindowManager
 import android.view.inputmethod.EditorInfo
@@ -53,6 +54,20 @@ class MainActivity : AppCompatActivity(), SecureWebViewCallbacks, WebChromeCallb
     private var currentSettings: BrowserSettings = BrowserSettings()
     private var customView: View? = null
     private var customViewCallback: WebChromeClient.CustomViewCallback? = null
+    private var gestureStartedAtTop = false
+
+    override fun dispatchTouchEvent(ev: MotionEvent): Boolean {
+        if (ev.actionMasked == MotionEvent.ACTION_DOWN) {
+            val tab = tabManager.activeTab()
+            val wv = tab?.webView
+            gestureStartedAtTop = tab != null &&
+                !tab.isHome() &&
+                wv != null &&
+                wv.scrollY == 0 &&
+                !wv.canScrollVertically(-1)
+        }
+        return super.dispatchTouchEvent(ev)
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -162,7 +177,21 @@ class MainActivity : AppCompatActivity(), SecureWebViewCallbacks, WebChromeCallb
             if (tab.isLoading) wv.stopLoading() else wv.reload()
         }
 
+        val density = resources.displayMetrics.density
         binding.swipeRefresh.setColorSchemeColors(ContextCompat.getColor(this, R.color.barq_primary))
+        binding.swipeRefresh.setDistanceToTriggerSync((160 * density).toInt())
+        binding.swipeRefresh.setSlingshotDistance((120 * density).toInt())
+        // Inspect the active WebView (not the FrameLayout wrapper) and require that the
+        // touch gesture itself started at scroll top so scrolling back up never reloads.
+        binding.swipeRefresh.setOnChildScrollUpCallback { _, _ ->
+            val tab = tabManager.activeTab()
+            val wv = tab?.webView
+            if (tab == null || tab.isHome() || wv == null) {
+                true
+            } else {
+                !gestureStartedAtTop || wv.scrollY > 0 || wv.canScrollVertically(-1)
+            }
+        }
         binding.swipeRefresh.setOnRefreshListener {
             val tab = tabManager.activeTab()
             if (tab != null && !tab.isHome()) {
@@ -360,10 +389,10 @@ class MainActivity : AppCompatActivity(), SecureWebViewCallbacks, WebChromeCallb
         }
 
         binding.webViewContainer.removeAllViews()
+        binding.swipeRefresh.isRefreshing = false
         if (tab.isHome()) {
             binding.homeContainer.visibility = View.VISIBLE
             binding.swipeRefresh.isEnabled = false
-            binding.swipeRefresh.isRefreshing = false
             refreshHomeDashboard(tab)
         } else {
             binding.homeContainer.visibility = View.GONE
@@ -751,6 +780,9 @@ class MainActivity : AppCompatActivity(), SecureWebViewCallbacks, WebChromeCallb
             tab.progress = progress
             tab.isLoading = progress in 1..99
             if (tabManager.activeTab()?.id == tabId) {
+                if (progress >= 100) {
+                    binding.swipeRefresh.isRefreshing = false
+                }
                 updateToolbarForTab(tab)
             }
         }
