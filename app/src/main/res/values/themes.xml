@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BarqBrowser" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/barq_primary</item>
+        <item name="colorOnPrimary">@color/barq_on_primary</item>
+        <item name="colorPrimaryContainer">@color/barq_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/barq_on_primary_container</item>
+        <item name="android:windowBackground">@color/barq_bg</item>
+        <item name="android:statusBarColor">@color/barq_surface</item>
+        <item name="android:navigationBarColor">@color/barq_surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

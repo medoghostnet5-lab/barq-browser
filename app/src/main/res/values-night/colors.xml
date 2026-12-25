@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="barq_primary">#2DD4BF</color>
+    <color name="barq_primary_dark">#14B8A6</color>
+    <color name="barq_on_primary">#042F2E</color>
+    <color name="barq_primary_container">#115E59</color>
+    <color name="barq_on_primary_container">#CCFBF1</color>
+
+    <color name="barq_bg">#0B1120</color>
+    <color name="barq_surface">#111827</color>
+    <color name="barq_surface_variant">#1E293B</color>
+    <color name="barq_border">#334155</color>
+    <color name="barq_text_primary">#F8FAFC</color>
+    <color name="barq_text_secondary">#94A3B8</color>
+
+    <color name="barq_secure">#34D399</color>
+    <color name="barq_warning">#FBBF24</color>
+    <color name="barq_danger">#F87171</color>
+
+    <color name="barq_incognito_bg">#0E0C16</color>
+    <color name="barq_incognito_surface">#1A1728</color>
+    <color name="barq_incognito_bar">#262139</color>
+    <color name="barq_incognito_accent">#C4B5FD</color>
+    <color name="barq_incognito_text">#F5F3FF</color>
+    <color name="barq_incognito_text_secondary">#A79EC7</color>
+    <color name="barq_incognito_border">#3B3554</color>
+
+    <color name="barq_launcher_bg">#0F172A</color>
+</resources>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Barq Browser</string>
+    <string name="tagline">Simple, fast &amp; private browsing</string>
+    <string name="incognito_tagline">Private tab — history &amp; cookies are not saved</string>
+    <string name="new_tab">New tab</string>
+    <string name="new_incognito_tab">Private tab</string>
+    <string name="search_or_url_hint">Search or enter URL</string>
+    <string name="home_search_hint">Search privately or enter address…</string>
+
+    <!-- Actions & content descriptions -->
+    <string name="action_back">Back</string>
+    <string name="action_forward">Forward</string>
+    <string name="action_home">Home</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_tabs">Tabs</string>
+    <string name="action_menu">Menu</string>
+    <string name="action_bookmark">Bookmark</string>
+    <string name="action_bookmarked">Bookmarked</string>
+    <string name="action_bookmarks">Bookmarks</string>
+    <string name="action_history">History</string>
+    <string name="action_downloads">Downloads</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_share">Share link</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_close_all">Close all</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_open">Open</string>
+    <string name="action_save">Save</string>
+    <string name="action_go_back_safe">Go back (Recommended)</string>
+    <string name="action_proceed_unsafe">Proceed anyway</string>
+    <string name="action_download">Download</string>
+    <string name="action_download_anyway">Download anyway</string>
+    <string name="action_allow">Allow</string>
+    <string name="action_deny">Deny</string>
+
+    <!-- Dashboard -->
+    <string name="privacy_shield_title">Privacy Shield</string>
+    <string name="privacy_shield_active">Active</string>
+    <string name="privacy_shield_paused">Paused</string>
+    <string name="stat_ads_blocked">Ads &amp; trackers blocked</string>
+    <string name="stat_https_upgrades">HTTPS upgrades</string>
+    <string name="stat_rules_loaded">%1$d filter rules active</string>
+    <string name="quick_access">Quick access</string>
+    <string name="incognito_badge">Private</string>
+    <string name="switch_to_incognito">Open Private Tab</string>
+    <string name="blocked_chip_desc">%1$d blocked on this tab</string>
+
+    <!-- Security messages -->
+    <string name="ssl_warning_title">Connection is not private</string>
+    <string name="ssl_warning_message">The security certificate for %1$s could not be verified (%2$s). Continuing may expose your data.</string>
+    <string name="http_warning_title">Unencrypted HTTP site</string>
+    <string name="http_warning_message">%1$s does not use HTTPS. Information sent on this page can be seen by others on your network.</string>
+    <string name="blocked_scheme_toast">Blocked unsafe link scheme: %1$s</string>
+    <string name="upgraded_https_toast">Upgraded connection to HTTPS</string>
+    <string name="external_app_title">Open external app?</string>
+    <string name="external_app_message">This link wants to open another app:\n%1$s</string>
+    <string name="external_app_missing">No app available to handle this link</string>
+    <string name="permission_request_title">Permission request</string>
+    <string name="permission_request_message">%1$s is requesting device permissions (camera/microphone). Allow?</string>
+    <string name="connection_secure_info">Connection is encrypted with HTTPS</string>
+    <string name="connection_insecure_info">Connection is NOT encrypted (HTTP)</string>
+    <string name="connection_error_info">Certificate error detected on this site</string>
+    <string name="connection_home_info">Local Barq Home Page</string>
+
+    <!-- Downloads -->
+    <string name="download_confirm_title">Confirm download</string>
+    <string name="download_risk_high_title">Dangerous file warning</string>
+    <string name="download_risk_medium_title">Caution: Archive / active file</string>
+    <string name="download_detail_format">File: %1$s\nSource: %2$s\nType: %3$s\nRisk: %4$s</string>
+    <string name="download_risk_low">Low</string>
+    <string name="download_risk_medium">Medium — verify source before opening</string>
+    <string name="download_risk_high">High — executable or installable file may harm your device</string>
+    <string name="download_started">Download started: %1$s</string>
+    <string name="download_incognito_note">Private mode: download will not be logged in browser history.</string>
+    <string name="download_failed">Could not start download</string>
+    <string name="downloads_empty">No downloads yet</string>
+    <string name="open_system_downloads">Open Downloads folder</string>
+
+    <!-- Bookmarks & History -->
+    <string name="bookmark_added">Added to bookmarks</string>
+    <string name="bookmark_removed">Removed from bookmarks</string>
+    <string name="bookmarks_empty">No bookmarks saved yet</string>
+    <string name="history_empty">No browsing history</string>
+    <string name="history_cleared">History cleared</string>
+    <string name="incognito_history_notice">Not saved in history (Private mode)</string>
+    <string name="search_filter_hint">Filter…</string>
+    <string name="clear_all_data_title">Clear all browsing data?</string>
+    <string name="clear_all_data_message">This will erase browsing history, cache, cookies, and web storage.</string>
+    <string name="all_data_cleared">All browsing data cleared</string>
+
+    <!-- Settings -->
+    <string name="setting_ad_blocker">Ad &amp; tracker blocker</string>
+    <string name="setting_ad_blocker_desc">Blocks ads, trackers, and cryptominers</string>
+    <string name="setting_force_https">Force HTTPS</string>
+    <string name="setting_force_https_desc">Automatically upgrade HTTP links to HTTPS</string>
+    <string name="setting_block_3p_cookies">Block third-party cookies</string>
+    <string name="setting_block_3p_cookies_desc">Limits cross-site tracking</string>
+    <string name="setting_dnt">Send Do Not Track header</string>
+    <string name="setting_dnt_desc">Sends DNT: 1 with top-level requests</string>
+    <string name="setting_javascript">Enable JavaScript</string>
+    <string name="setting_javascript_desc">Disable for maximum speed &amp; security</string>
+    <string name="setting_search_engine">Search engine</string>
+    <string name="setting_language">Language</string>
+    <string name="lang_system">System default</string>
+    <string name="lang_arabic">العربية (Arabic)</string>
+    <string name="lang_english">English</string>
+    <string name="setting_clear_data">Clear browsing data</string>
+    <string name="setting_reset_stats">Reset shield statistics</string>
+    <string name="stats_reset_done">Shield statistics reset</string>
+    <string name="incognito_isolation_strong">Strong isolation (WebView profile)</string>
+    <string name="incognito_isolation_fallback">Standard isolation (clear on close)</string>
+    <string name="privacy_info_summary">Tabs: %1$d • %2$s</string>
+    <string name="share_chooser_title">Share link via</string>
+</resources>

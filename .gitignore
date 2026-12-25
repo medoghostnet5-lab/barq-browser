@@ -1,0 +1,22 @@
+# Gradle & build artifacts
+.gradle/
+build/
+app/build/
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keys & signing (never commit!)
+*.jks
+*.keystore
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">متصفح برق</string>
+    <string name="tagline">تصفح بسيط، سريع، وآمن</string>
+    <string name="incognito_tagline">تبويب خاص — لا يُحفظ السجل أو الكوكيز</string>
+    <string name="new_tab">تبويب جديد</string>
+    <string name="new_incognito_tab">تبويب خاص</string>
+    <string name="search_or_url_hint">ابحث أو أدخل عنوان الموقع</string>
+    <string name="home_search_hint">ابحث بخصوصية أو أدخل رابطاً…</string>
+
+    <!-- Actions & content descriptions -->
+    <string name="action_back">رجوع</string>
+    <string name="action_forward">تقدم</string>
+    <string name="action_home">الرئيسية</string>
+    <string name="action_refresh">تحديث</string>
+    <string name="action_stop">إيقاف</string>
+    <string name="action_tabs">التبويبات</string>
+    <string name="action_menu">القائمة</string>
+    <string name="action_bookmark">إضافة للمفضلة</string>
+    <string name="action_bookmarked">في المفضلة</string>
+    <string name="action_bookmarks">المفضلة</string>
+    <string name="action_history">السجل</string>
+    <string name="action_downloads">التحميلات</string>
+    <string name="action_settings">الإعدادات</string>
+    <string name="action_share">مشاركة الرابط</string>
+    <string name="action_clear">مسح</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_close_all">إغلاق الكل</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_open">فتح</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_go_back_safe">العودة بأمان (موصى به)</string>
+    <string name="action_proceed_unsafe">المتابعة على مسؤوليتي</string>
+    <string name="action_download">تحميل</string>
+    <string name="action_download_anyway">تحميل رغم التحذير</string>
+    <string name="action_allow">سماح</string>
+    <string name="action_deny">رفض</string>
+
+    <!-- Dashboard -->
+    <string name="privacy_shield_title">درع الخصوصية</string>
+    <string name="privacy_shield_active">مفعّل</string>
+    <string name="privacy_shield_paused">متوقف</string>
+    <string name="stat_ads_blocked">إعلانات ومتعقبات محظورة</string>
+    <string name="stat_https_upgrades">ترقيات HTTPS الآمنة</string>
+    <string name="stat_rules_loaded">%1$d قاعدة حظر مفعّلة</string>
+    <string name="quick_access">وصول سريع</string>
+    <string name="incognito_badge">خاص</string>
+    <string name="switch_to_incognito">فتح تبويب خاص</string>
+    <string name="blocked_chip_desc">تم حظر %1$d عنصر في هذا التبويب</string>
+
+    <!-- Security messages -->
+    <string name="ssl_warning_title">الاتصال غير آمن</string>
+    <string name="ssl_warning_message">تعذّر التحقق من شهادة الأمان للموقع %1$s (%2$s). المتابعة قد تعرّض بياناتك للخطر.</string>
+    <string name="http_warning_title">موقع HTTP غير مشفّر</string>
+    <string name="http_warning_message">الموقع %1$s لا يستخدم HTTPS. قد يطّلع الآخرون على الشبكة على البيانات المرسلة.</string>
+    <string name="blocked_scheme_toast">تم حظر رابط غير آمن من نوع: %1$s</string>
+    <string name="upgraded_https_toast">تمت ترقية الاتصال تلقائياً إلى HTTPS</string>
+    <string name="external_app_title">فتح تطبيق خارجي؟</string>
+    <string name="external_app_message">هذا الرابط يطلب فتح تطبيق آخر:\n%1$s</string>
+    <string name="external_app_missing">لا يوجد تطبيق متاح لفتح هذا الرابط</string>
+    <string name="permission_request_title">طلب صلاحية</string>
+    <string name="permission_request_message">الموقع %1$s يطلب صلاحيات الجهاز (كاميرا/ميكروفون). هل تسمح بذلك؟</string>
+    <string name="connection_secure_info">الاتصال مشفّر وآمن عبر HTTPS</string>
+    <string name="connection_insecure_info">الاتصال غير مشفّر (HTTP)</string>
+    <string name="connection_error_info">تم اكتشاف خطأ في شهادة الأمان</string>
+    <string name="connection_home_info">صفحة بداية برق المحلية</string>
+
+    <!-- Downloads -->
+    <string name="download_confirm_title">تأكيد التحميل</string>
+    <string name="download_risk_high_title">تحذير: ملف خطير محتمل</string>
+    <string name="download_risk_medium_title">تنبيه: ملف مضغوط أو نشط</string>
+    <string name="download_detail_format">الملف: %1$s\nالمصدر: %2$s\nالنوع: %3$s\nالمخاطرة: %4$s</string>
+    <string name="download_risk_low">منخفضة</string>
+    <string name="download_risk_medium">متوسطة — تحقّق من المصدر قبل الفتح</string>
+    <string name="download_risk_high">مرتفعة — ملف تنفيذي أو تثبيت قد يضر بجهازك</string>
+    <string name="download_started">بدأ التحميل: %1$s</string>
+    <string name="download_incognito_note">الوضع الخاص: لن يُسجّل التحميل في سجل المتصفح.</string>
+    <string name="download_failed">تعذّر بدء التحميل</string>
+    <string name="downloads_empty">لا توجد تحميلات بعد</string>
+    <string name="open_system_downloads">فتح مجلد التحميلات</string>
+
+    <!-- Bookmarks & History -->
+    <string name="bookmark_added">تمت الإضافة إلى المفضلة</string>
+    <string name="bookmark_removed">تمت الإزالة من المفضلة</string>
+    <string name="bookmarks_empty">لا توجد مواقع في المفضلة</string>
+    <string name="history_empty">سجل التصفح فارغ</string>
+    <string name="history_cleared">تم مسح السجل</string>
+    <string name="incognito_history_notice">لا يُحفظ في السجل (وضع خاص)</string>
+    <string name="search_filter_hint">تصفية…</string>
+    <string name="clear_all_data_title">مسح جميع بيانات التصفح؟</string>
+    <string name="clear_all_data_message">سيتم حذف السجل، ذاكرة التخزين المؤقت، ملفات الكوكيز، وبيانات المواقع.</string>
+    <string name="all_data_cleared">تم مسح جميع بيانات التصفح</string>
+
+    <!-- Settings -->
+    <string name="setting_ad_blocker">حظر الإعلانات والمتعقبات</string>
+    <string name="setting_ad_blocker_desc">يحظر الإعلانات وأدوات التتبع ومعدّني العملات</string>
+    <string name="setting_force_https">فرض الاتصال الآمن HTTPS</string>
+    <string name="setting_force_https_desc">يرقّي روابط HTTP تلقائياً إلى HTTPS</string>
+    <string name="setting_block_3p_cookies">حظر كوكيز الطرف الثالث</string>
+    <string name="setting_block_3p_cookies_desc">يحد من التتبع بين المواقع</string>
+    <string name="setting_dnt">إرسال طلب عدم التتبع (DNT)</string>
+    <string name="setting_dnt_desc">يرسل ترويسة DNT: 1 مع طلبات التصفح</string>
+    <string name="setting_javascript">تفعيل JavaScript</string>
+    <string name="setting_javascript_desc">عطّله لأقصى سرعة وأمان</string>
+    <string name="setting_search_engine">محرك البحث</string>
+    <string name="setting_language">اللغة</string>
+    <string name="lang_system">لغة النظام</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="lang_english">English</string>
+    <string name="setting_clear_data">مسح بيانات التصفح</string>
+    <string name="setting_reset_stats">إعادة ضبط إحصائيات الدرع</string>
+    <string name="stats_reset_done">تمت إعادة ضبط الإحصائيات</string>
+    <string name="incognito_isolation_strong">عزل كامل (ملف تعريف مستقل)</string>
+    <string name="incognito_isolation_fallback">عزل قياسي (مسح عند الإغلاق)</string>
+    <string name="privacy_info_summary">التبويبات: %1$d • %2$s</string>
+    <string name="share_chooser_title">مشاركة الرابط عبر</string>
+</resources>
