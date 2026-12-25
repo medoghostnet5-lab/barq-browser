@@ -4,6 +4,11 @@
 
 A **simple, fast, and secure** Android browser built natively with **Kotlin + Android WebView** and Material 3.
 
+## تحميل مباشر للتجربة | Direct APK Download
+
+- **[حمّل BarqBrowser-v1.0.0-debug.apk (5.8 MB)](https://github.com/medoghostnet5-lab/barq-browser/raw/main/releases/BarqBrowser-v1.0.0-debug.apk)**
+- عند التثبيت على أندرويد، قد يطلب النظام السماح بـ **«تثبيت التطبيقات غير المعروفة»** لأنها نسخة تجريبية (Debug).
+
 ## الميزات الرئيسية | Key Features
 
 - **حظر الإعلانات وأدوات التتبع (Ad & Tracker Blocker):**
